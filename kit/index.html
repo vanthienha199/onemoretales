@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Viral Block Films Kit | Make Roblox-style story films with your own Claude</title>
+<meta name="description" content="A kit that teaches your own Claude Code to make Roblox-style 3D story shorts, from one idea to a finished vertical film. $12.99 founding price.">
+<meta name="theme-color" content="#120d1c">
+<meta property="og:title" content="Viral Block Films Kit">
+<meta property="og:description" content="One idea. Your Claude. A Roblox-style film like these.">
+<meta property="og:image" content="media/reel.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2316101f%27/%3E%3Crect x=%277%27 y=%277%27 width=%2718%27 height=%2718%27 fill=%27%23ffc21a%27/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top"><i></i>viral block <b>films</b></a>
+  <nav><a class="ul" href="#films">Films</a><a class="ul" href="#room">The room</a><a class="ul" href="#results">Results</a><a class="ul" href="#faq">FAQ</a>
+  <a class="btn p sm" href="https://viralblockfilms.gumroad.com/l/njwvja" data-gumroad-overlay-checkout="true">Get the kit</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <img src="media/bg-desktop.jpg" alt="" id="bgimg">
+    <video id="bgvid" muted loop playsinline preload="auto" poster="media/bg-desktop.jpg" style="position:absolute;inset:0"><source id="bgsrc" type="video/mp4"></video>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="card">
+      <span class="eyebrow">Viral Block Films kit</span>
+      <h1 class="cap pop" id="h1" aria-label="One idea. Your Claude. A Roblox film like these."><span data-split>one idea.</span><br><span class="y" data-split>your claude.</span><br><span data-split>a roblox film</span><br><span class="y" data-split>like these.</span></h1>
+      <div class="idea" id="ideabox">
+        <div class="t"><label for="idea-out">YOUR IDEA</label><output id="idea-out" aria-live="off"></output></div>
+        <button class="btn p" id="make" type="button">Make my film</button>
+      </div>
+      <div class="tabs" role="tablist" aria-label="How a film gets made">
+        <button class="tab" role="tab" aria-selected="true" data-i="0"><small>01</small>Idea</button>
+        <button class="tab" role="tab" aria-selected="false" data-i="1"><small>02</small>Shot plan</button>
+        <button class="tab" role="tab" aria-selected="false" data-i="2"><small>03</small>Voice</button>
+        <button class="tab" role="tab" aria-selected="false" data-i="3"><small>04</small>Film</button>
+      </div>
+      <div class="cta-row">
+        <a class="btn p" href="https://viralblockfilms.gumroad.com/l/njwvja" data-gumroad-overlay-checkout="true">Get the kit <span class="pr">$12.99</span></a>
+        <a class="btn g" href="#films">&#9654;&nbsp; See the films</a>
+      </div>
+      <ul class="checks"><li>Skill, guide, library, templates</li><li>Runs on your own Claude</li><li>Mac, Roblox Studio</li></ul>
+      <p class="fine">Demo of the process. The real run happens on your Mac. Needs a paid Claude plan and an ElevenLabs key (not included). 18+ or with a parent's permission.</p>
+    </div>
+
+    <div class="phone-col">
+      <div class="stats" aria-label="Results from my own channels"><b>4.2M</b><span>views</span><i></i><b>12,000+</b><span>followers</span><em>Nov 8 – Dec 5</em></div>
+      <div class="phone" id="phone">
+        <div class="screen">
+          <div class="layer on idea-scr" data-l="0"><img src="media/bulldog.jpg" alt=""><p id="idea-scr"></p></div>
+          <div class="layer plan-scr" data-l="1"><img src="media/shotplan.jpg" alt="Shot plan contact sheet from a real film"></div>
+          <div class="layer voice-scr" data-l="2"><img src="media/voice.jpg" alt="Waveform of the reel voice track"></div>
+          <div class="layer" data-l="3"><video id="reelvid" muted loop playsinline preload="auto" poster="media/reel.jpg" src="media/reel.mp4"></video></div>
+          </div>
+        <div class="segs" id="segs"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="chip" id="chip"><b>01 IDEA</b><span>One sentence is enough to start.</span></div>
+      <div class="sticker">real footage from the kit, no mockups</div>
+    </div>
+  </div>
+</section>
+
+<section class="films" id="films">
+  <div class="wrap head">
+    <div><span class="eyebrow">The films</span><h2 class="cap h2 pop" style="margin-top:16px" data-split-h aria-label="made with this pipeline">made with <span class="y">this pipeline.</span></h2></div>
+    <p class="lede rv">Finished story films from my channels, all made with the process the kit teaches. They play muted while on screen. Tap one to watch with sound.</p>
+  </div>
+  <div class="wrap"><div class="gallery" id="gallery"></div></div>
+</section>
+<dialog id="lb" aria-label="Film player"><div class="lb-in"><button class="lb-x" id="lbx" aria-label="Close">&times;</button><video id="lbv" playsinline loop></video><div class="lb-cap"><b id="lbt"></b><a class="btn p sm" href="https://viralblockfilms.gumroad.com/l/njwvja" data-gumroad-overlay-checkout="true">Get the kit <span class="pr">$12.99</span></a></div></div></dialog>
+
+<section class="room" id="room" aria-label="Interactive 3D tour of the room where the films are made">
+  <div class="room-pin" id="roompin">
+    <canvas id="rc" aria-hidden="true"></canvas>
+    <img class="room-poster" src="media/room.jpg" alt="A desk with four vertical monitors playing films, a bookshelf holding the kit, lightsabers and a galaxy window">
+    <div class="room-vig"></div>
+    <div class="room-head"><span class="eyebrow">The room</span></div>
+    <div id="tags"></div>
+    <div class="dots" id="dots"></div>
+    <div class="room-caps" id="rcaps">
+      <div class="rc on"><span class="n">SCROLL TO WALK IN</span><h3>this is where they get made.</h3><p>One desk, four screens, one Claude. Keep scrolling and the camera walks to the desk.</p></div>
+      <div class="rc"><span class="n">STEP 1</span><h3>write one idea.</h3><p>A sentence or a rough story. Your own Claude Code turns it into a script and a shot plan that you approve before anything gets built.</p></div>
+      <div class="rc"><span class="n">STEP 2</span><h3>claude builds and films it.</h3><p>It sets the scene up in Roblox Studio, captures every shot and checks the frames. Every screen on this desk plays one of our films.</p></div>
+      <div class="rc"><span class="n">STEP 3</span><h3>voice, captions, export.</h3><p>Your ElevenLabs voice, our caption style, a vertical file ready to post. You press publish.</p></div>
+      <div class="rc"><span class="n">WHAT IS ON THE SHELF</span><h3>four parts, one kit.</h3><p>Skill, Guide, Library, Templates. Counts are on the labels.</p></div>
+      <div class="rc"><span class="n">YOUR TURN</span><h3>pull up a chair.</h3><p>$12.99 founding price for the first 100 buyers.</p><a class="btn p" href="https://viralblockfilms.gumroad.com/l/njwvja" data-gumroad-overlay-checkout="true">Get the kit <span class="pr">$12.99</span></a></div>
+    </div>
+    <div class="hint" id="hint">SCROLL</div>
+  </div>
+</section>
+
+<section class="ba" id="before-after">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Before / after</span><h2 class="cap h2 pop" style="margin-top:16px" data-split-h aria-label="my first film, and now">my first film, <span class="y">and now.</span></h2></div>
+    <div class="ba-wrap">
+      <div class="ba-side rv"><b>day one.</b>The first video I ever made, as it was.</div>
+      <div class="cmp" id="cmp" role="slider" tabindex="0" aria-label="Before and after comparison slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <video muted loop playsinline preload="metadata" poster="media/before.jpg" src="media/before.mp4" class="b"></video>
+        <video muted loop playsinline preload="metadata" poster="media/after.jpg" src="media/after.mp4" class="a"></video>
+                <div class="bar"><div class="knob">&#8596;</div></div>
+      </div>
+      <div class="cmp-lab"><span>First video</span><span class="r">Now</span></div>
+      <div class="ba-side r rv"><b>now.</b>A recent film, planned shot by shot with the same process the kit teaches.</div>
+    </div>
+  </div>
+</section>
+
+<section class="res" id="results">
+  <div class="wrap">
+    <span class="eyebrow">Results</span>
+    <h2 class="cap h2 pop" style="margin-top:16px" data-split-h aria-label="what happened on my channels">what happened on <span class="y">my channels.</span></h2>
+    <div class="res-grid rv">
+      <div class="big"><div class="num" data-count="4.2" data-dec="1" data-suf="M">4.2M</div><span class="unit">views</span><p class="sub">From my own channels, Nov 8 – Dec 5, 2026.</p>
+        <div class="meter" aria-hidden="true"><i style="--h:.15"></i><i style="--h:.2"></i><i style="--h:.26"></i><i style="--h:.3"></i><i style="--h:.4"></i><i style="--h:.35"></i><i style="--h:.5"></i><i style="--h:.62"></i><i style="--h:.58"></i><i style="--h:.75"></i><i style="--h:.88"></i><i style="--h:1"></i></div></div>
+      <div class="stack">
+        <div class="big sm"><div class="num" data-count="12000" data-suf="+">12,000+</div><span class="unit">followers</span><p class="sub">Facebook 8.4K, Instagram 4.3K.</p></div>
+      </div>
+    </div>
+    <p class="src">Views and followers from my own channels, Nov 8 &ndash; Dec 5, 2026. My results, not a promise.</p>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="pc rv">
+      <div>
+        <span class="eyebrow">The kit</span>
+        <h2 class="cap pop" style="font-size:clamp(2.4rem,5vw,4.4rem);margin-top:16px" data-split-h aria-label="everything on the shelf">everything <span class="y">on the shelf.</span></h2>
+        <ul class="parts">
+          <li><span class="ic">S</span><div><b>Skill</b><span>15 files including 13 scripts. Teaches your Claude Code the whole process.</span></div></li>
+          <li><span class="ic">G</span><div><b>Guide</b><span>12-page PDF plus 10 lessons, gate by gate.</span></div></li>
+          <li><span class="ic">L</span><div><b>Library</b><span>6 Luau modules and 2 Python tools for scenes, camera and checks.</span></div></li>
+          <li><span class="ic">T</span><div><b>Templates</b><span>5 files including 20 hooks, caption style and a posting checklist.</span></div></li>
+        </ul>
+      </div>
+      <div class="buy">
+        <div class="amt">$12.99<small>founding price</small></div>
+        <p class="tag2">For the first 100 buyers.</p>
+        <a class="btn p" href="https://viralblockfilms.gumroad.com/l/njwvja" data-gumroad-overlay-checkout="true">Get the kit <span class="pr">$12.99</span></a>
+        <p class="tiers">Next 100 buyers: $15.99. After that: $29.99.</p>
+        <p class="reqs">Needs a Mac, Roblox Studio, a paid Claude plan, an ElevenLabs key, and a 4K display or a roughly $10 HDMI dummy plug. 18+ or with a parent's permission.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div><span class="eyebrow">FAQ</span><h2 class="cap h2 pop" style="margin-top:16px;font-size:clamp(2.4rem,5vw,4.6rem)" data-split-h aria-label="straight answers">straight <span class="y">answers.</span></h2><p class="lede" style="margin-top:20px">What you need, what is not included, and what I can't promise.</p></div>
+    <div>
+      <details><summary>What do I need?</summary><p>A Mac, Roblox Studio, and a paid Claude plan with Claude Code. The guide also lists ffmpeg, Node 18+, Python 3 with Pillow and numpy, an ElevenLabs account for voice, licensed music, and a 4K display or a roughly $10 4K HDMI dummy plug for sharp capture.</p></details>
+      <details><summary>Does it work on Windows?</summary><p>I have tested it on a Mac only. The capture step clicks Roblox Studio menus with a macOS tool, so Windows is not tested and I cannot promise it works. If you are on Windows, wait for a tested version.</p></details>
+      <details><summary>Is it affiliated with Roblox?</summary><p>No. "Roblox-style" describes the look only. The kit is not made by or connected to Roblox, Claude, ElevenLabs or any social platform.</p></details>
+      <details><summary>Are voices, music and fonts included?</summary><p>No. You use your own ElevenLabs key, music you are licensed to use, and the free Montserrat font. You are responsible for anything you add.</p></details>
+      <details><summary>Will I get views like yours?</summary><p>I can't say. 4.2M views from Nov 8 to Dec 5, 2026 is what happened on my channels. It is my result, not a promise, and results vary.</p></details>
+      <details><summary>Who can buy it?</summary><p>You must be 18+, or have a parent's permission.</p></details>
+      <details><summary>What if it will not run?</summary><p>Follow the guide's troubleshooting section first. If it still will not run, contact me through your Gumroad receipt. See the <a class="ul" href="refund.html">refund policy</a>.</p></details>
+      <details><summary>How do I get the link from a reel?</summary><p>Comment KIT on any reel and I'll DM you the link.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final"><div class="wrap">
+  <h2 class="cap pop" data-split-h aria-label="build your first film this week">build your first film <span class="y">this week.</span></h2>
+  <a class="btn p" href="https://viralblockfilms.gumroad.com/l/njwvja" data-gumroad-overlay-checkout="true">Get the kit <span class="pr">$12.99</span></a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Legal"><a class="ul" href="terms.html">Terms</a><a class="ul" href="privacy.html">Privacy</a><a class="ul" href="refund.html">Refund policy</a></nav>
+  <p>Viral Block Films is made by Ha. Checkout, taxes and file delivery are handled by Gumroad, the seller of record. Not affiliated with or endorsed by Roblox, Anthropic, ElevenLabs, TikTok, YouTube, Instagram or Facebook. Results may vary. 18+ or with a parent's permission.</p>
+</div></footer>
+
+<div class="sticky" id="bar"><div><span>$12.99</span><small>Founding price, first 100</small></div>
+  <a class="btn p sm" href="https://viralblockfilms.gumroad.com/l/njwvja" data-gumroad-overlay-checkout="true">Get the kit</a></div>
+
+<script src="https://gumroad.com/js/gumroad.js" async></script>
+<script src="site.js" defer></script>
+<script type="module" src="room.js"></script>
+</body>
+</html>
