@@ -154,7 +154,7 @@ async function init(){
   // Skill: amber cartridge
   const skill=new THREE.Group();skill.position.set(CX+.15,shelfTop(4.3),-1.7);partsG.add(skill);
   add(new THREE.Mesh(new RoundedBoxGeometry(.7,1.55,1.25,3,.08),std({color:0x24262c,metalness:.7,roughness:.35})),[0,.78,0],skill);
-  face(skill,label('SKILL','15 files','#ffb12a','#1a1206'),1.05,1.05,[.36,.8,0]);
+  face(skill,label('SKILL','16 files','#ffb12a','#1a1206'),1.05,1.05,[.36,.8,0]);
   const sl=new THREE.PointLight(0xffa733,isMobile?0:2,5,2);sl.position.set(1.2,1,0);skill.add(sl);
   // Guide: standing book
   const guide=new THREE.Group();guide.position.set(CX+.15,shelfTop(4.3),1.4);partsG.add(guide);
@@ -211,8 +211,8 @@ async function init(){
   const tagsEl=document.getElementById('tags');
   const defs=[
     ...films.map((f,i)=>({txt:f.name,sub:'',obj:monitors[i],off:[0,.95*ms,.45],below:true,show:portrait?['mon','reel','sab']:['mon','reel','desk','door','turn','sab']})),
-    {txt:'Skill',sub:'15 files, 13 scripts',obj:skill,off:[.3,2.1,0],show:['shelf']},
-    {txt:'Guide',sub:'12-page PDF + 10 lessons',obj:guide,off:[.3,2.4,0],show:['shelf']},
+    {txt:'Skill',sub:'16 files, 14 scripts',obj:skill,off:[.3,2.1,0],show:['shelf']},
+    {txt:'Guide',sub:'9-page PDF + 10 lessons',obj:guide,off:[.3,2.4,0],show:['shelf']},
     {txt:'Library',sub:'6 Luau + 2 Python',obj:lib,off:[.3,1.5,0],show:['shelf']},
     {txt:'Templates',sub:'5 files, 20 hooks',obj:tp,off:[.3,1.9,0],show:['shelf']}
   ];
